@@ -9,6 +9,8 @@ phrases = {
     "qual a sua versão?": "Minha versão é a HIA 0.1-alpha.1!"
 }
 
+# Motorzin do HIA e como você pode falar com ele/ela
+
 print("A HIA está carregada com todas as mensagens e respostas dela/dele (Ela n tem gênero, ent chamo ela de ela ou as vezes ele, escreva exit para sair.)")
 
 while True:
