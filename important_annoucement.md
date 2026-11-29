@@ -1,4 +1,4 @@
-# Annoucement
+# Announcement
 
 From now on, we use AI to add things on the H.A.Is dict.
 
